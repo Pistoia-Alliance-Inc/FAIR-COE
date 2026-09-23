@@ -7,9 +7,13 @@ This Community of Experts supports the implementation of the Findable, Accessibl
 - The [Pistoia Alliance](https://pistoiaalliance.org/) FAIR-for-Pharma Community of Experts (COE) supports the implementation of the Findable, Accessible, Interoperable and Re-usable (FAIR) guiding principles in the life sciences by promoting best practices as well as supporting enabling methods and tools across industries.
 - Link: [FAIR-COE](https://pistoiaalliance.org/community/fair-for-pharma/)
 
-## FAIR Maturity Matrix
+## FAIR Maturity Matrix (FAIRMM)
 - An organisational maturity model of FAIR implementation.
 - Link: [fairmm.pistoiaalliance.org](http://fairmm.pistoiaalliance.org/)
+
+## FAIR Business Valur (FBV)
+- A structured, community-driven approach to define, measure, and communicate the business value of FAIR data in pharmaceutical and life sciences organizations.
+- Link: [fairbv.pistoiaalliance.org](https://pistoia-alliance-inc.github.io/FAIR-COE/domains/fair-business-value/)
 
 ## FAIR Toolkit for Life Science Industry
 - Use cases and methods collated by data science professionals from leading companies in the pharmaceutical, agrifood and biotechnology sectors.
