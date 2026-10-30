@@ -6,5 +6,5 @@ promotion:
     - slug: fair-maturity-matrix
       ref: refs/tags/docs-public-v1.0.21
     - slug: fair-business-value
-      ref: refs/tags/docs-public-v1.0.7
-#    test
+      ref: refs/tags/docs-public-v1.0.8
+
